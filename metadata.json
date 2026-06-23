@@ -1,0 +1,6 @@
+{
+  "name": "InsightVault",
+  "description": "AI-Powered Inspirational Clip Generator: Translate long speeches, podcasts, and interviews into high-impact inspirational vertical shorts instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
